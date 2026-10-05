@@ -25,9 +25,9 @@ function Checkout() {
   const { lines, subtotal } = useCart();
   const [step, setStep] = useState(0);
   const [info, setInfo] = useState({ nom: "", tel: "", adresse: "", ville: "" });
-  const [zoneId, setZoneId] = useState(ZONES[0].id);
+  const [zoneId, setZoneId] = useState<string>(ZONES[0]?.id ?? "dakar");
   const [pay, setPay] = useState<string>(PAYMENTS[0].label);
-  const zone = ZONES.find((z) => z.id === zoneId)!;
+  const zone = ZONES.find((z) => z.id === zoneId) ?? ZONES[0]!;
   const shipping = zone.price ?? 0;
   const total = subtotal + shipping;
   const infoOk = info.nom.trim() && info.tel.trim() && info.adresse.trim() && info.ville.trim();

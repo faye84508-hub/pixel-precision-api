@@ -8,7 +8,7 @@ export function ProductCard({ p }: { p: Product }) {
   const { add } = useCart();
   const [qty, setQty] = useState(1);
   const colors = p.colors ?? EGG_COLORS;
-  const [color, setColor] = useState(colors[0]);
+  const [color, setColor] = useState<string>(colors[0] ?? "Rouges");
   return (
     <article className="group flex flex-col overflow-hidden rounded-3xl border border-border/70 bg-card shadow-soft transition duration-500 hover:-translate-y-1.5 hover:shadow-float">
       <div className="relative aspect-square overflow-hidden bg-cream">
