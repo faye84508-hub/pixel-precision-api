@@ -251,7 +251,7 @@ function AfricaMap() {
       <path d="M95 18 L150 12 L185 30 L215 28 L240 58 L262 92 L290 110 L272 150 L250 170 L240 210 L222 240 L210 280 L180 315 L160 318 L148 290 L140 250 L128 215 L110 195 L80 182 L48 175 L22 150 L12 118 L25 82 L52 52 Z" fill="url(#af)" stroke="oklch(0.78 0.14 80)" strokeWidth="1.5" strokeDasharray="4 4" />
       <circle cx="22" cy="120" r="7" fill="oklch(0.8 0.145 82)" />
       <circle cx="22" cy="120" r="16" fill="none" stroke="oklch(0.8 0.145 82)" strokeOpacity=".5"><animate attributeName="r" from="8" to="28" dur="2.4s" repeatCount="indefinite" /><animate attributeName="opacity" from="1" to="0" dur="2.4s" repeatCount="indefinite" /></circle>
-      {[[90, 140], [150, 90], [200, 180], [170, 260], [240, 120]].map(([x, y]) => (
+      {([[90, 140], [150, 90], [200, 180], [170, 260], [240, 120]] as const).map(([x, y]) => (
         <g key={`${x}-${y}`}>
           <path d={`M22 120 Q ${(22 + x) / 2} ${Math.min(y, 120) - 50} ${x} ${y}`} fill="none" stroke="oklch(0.8 0.145 82)" strokeOpacity=".5" strokeWidth="1" />
           <circle cx={x} cy={y} r="3.5" fill="oklch(0.8 0.145 82)" />
