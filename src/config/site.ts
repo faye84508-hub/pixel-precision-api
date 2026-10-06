@@ -1,4 +1,5 @@
 // Toutes les données modifiables du site RZ Business.
+import p30Blanc from "@/assets/p-30-blanc.jpg";
 import p30 from "@/assets/p-30.jpg";
 import p60 from "@/assets/p-60.jpg";
 import p300 from "@/assets/p-300.jpg";
@@ -25,6 +26,7 @@ export type Product = {
 };
 
 export const PRODUCTS: Product[] = [
+  { id: "tablette-30-blancs", name: "Tablette de 30 œufs blancs", description: "La tablette de 30 œufs blancs, fraîche et soigneusement sélectionnée.", quantity: "30 œufs blancs", price: 2500, image: p30Blanc, colors: ["Blancs"], badge: "Nouveau" },
   { id: "plateau-30", name: "Plateau de 30 œufs", description: "Le format idéal pour la famille, frais et soigneusement sélectionnés.", quantity: "30 œufs", price: 3000, image: p30, colors: ["Rouges", "Blancs"] },
   { id: "plateaux-60", name: "2 plateaux — 60 œufs", description: "Deux plateaux pour faire le plein, à prix avantageux.", quantity: "60 œufs", price: 5800, image: p60, colors: ["Rouges", "Blancs"], badge: "Populaire" },
   { id: "carton-300", name: "Carton de 10 plateaux — 300 œufs", description: "Pour les revendeurs, boutiques et grandes familles.", quantity: "300 œufs", price: 28000, image: p300, colors: ["Rouges", "Blancs"], badge: "Gros" },
