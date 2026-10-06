@@ -105,10 +105,11 @@
 }
 @utility container-rz { width: 100%; max-width: 80rem; margin-inline: auto; padding-inline: 1.25rem; @media (width >= 48rem) { padding-inline: 2rem; } }
 
+@utility btn {
+  @apply inline-flex items-center justify-center gap-2 rounded-full px-6 py-3.5 text-sm font-semibold tracking-wide transition-all duration-300 disabled:opacity-50 disabled:pointer-events-none;
+}
+
 @layer components {
-  .btn {
-    @apply inline-flex items-center justify-center gap-2 rounded-full px-6 py-3.5 text-sm font-semibold tracking-wide transition-all duration-300 disabled:opacity-50 disabled:pointer-events-none;
-  }
   .btn-gold { @apply btn bg-gold text-primary-foreground shadow-gold hover:-translate-y-0.5 hover:brightness-105; }
   .btn-ink { @apply btn bg-ink text-ink-foreground hover:bg-ink-soft hover:-translate-y-0.5; }
   .btn-ghost-light { @apply btn border border-ink-foreground/40 text-ink-foreground backdrop-blur-sm hover:bg-ink-foreground/10; }
