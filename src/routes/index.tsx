@@ -149,7 +149,7 @@ function Products() {
     <section id="produits" className="py-24 md:py-32">
       <div className="container-rz">
         <SectionHead eyebrow="La sélection" title="Nos produits" sub="Découvrez notre sélection d'œufs pour particuliers et professionnels. Disponibles en œufs rouges et en œufs blancs." />
-        <div className="mt-16 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+        <div className="mt-16 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
           {PRODUCTS.map((p, k) => (
             <Reveal key={p.id} delay={k * 100}><ProductCard p={p} /></Reveal>
           ))}
@@ -339,7 +339,7 @@ function Testimonials() {
 }
 
 const FAQ = [
-  { q: "Quels types d'œufs proposez-vous ?", a: "Nous proposons des œufs frais rouges et blancs, en plateaux de 30, en lots de 2 plateaux et en cartons de 300 ou 360 œufs." },
+  { q: "Quels types d'œufs proposez-vous ?", a: "Nous proposons des œufs frais rouges et blancs : la tablette de 30 œufs blancs à 2 500 FCFA, les plateaux de 30, les lots de 2 plateaux et les cartons de 300 ou 360 œufs." },
   { q: "Puis-je commander en gros ?", a: "Oui. Nos cartons de 10 plateaux (300 œufs) et cartons professionnels (360 œufs) sont pensés pour les revendeurs et professionnels. Demandez un devis pour de grandes quantités." },
   { q: "Puis-je commander au détail ?", a: "Oui, vous pouvez commander dès un plateau de 30 œufs." },
   { q: "Livrez-vous au Sénégal ?", a: "Oui, nous livrons partout au Sénégal : Dakar, banlieue et régions." },
