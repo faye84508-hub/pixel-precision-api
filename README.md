@@ -1,24 +1,38 @@
-# Pixel Perfect View
+# Pixel Precision API
 
-Implement exactly the screenshot and nothing else
+Dépôt associé à un projet initialisé avec [Lovable](https://lovable.dev).
 
-This project was built with [Lovable](https://lovable.dev).
+## Présentation
 
-## Build with Lovable
+Le README d'origine indique un workflow de synchronisation avec l'éditeur Lovable. Le nom du dépôt évoque une API, mais les fonctionnalités backend et les endpoints n'ont pas encore été documentés ici.
 
-Continue developing this project in the [Lovable editor](https://lovable.dev/projects/ce00ac89-64ce-46fb-b313-f9dd08738555).
+## Développement
 
-- **Ship faster**: describe what you want to build and Lovable handles the code.
-- **Stay in sync**: every change made in Lovable is committed straight to this repository.
-- **Full ownership**: this code is yours. Push to `main` on GitHub and your changes sync back into Lovable, ready for your next prompt.
+Prérequis : Node.js et npm.
 
-## Development
-
-Prefer working locally? You need Node.js and npm — [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating).
-
-```sh
-git clone <this-repository-url>
-cd <repository-name>
-npm i
+```bash
+npm install
 npm run dev
 ```
+
+Pour cloner le dépôt :
+
+```bash
+git clone https://github.com/faye84508-hub/pixel-precision-api.git
+cd pixel-precision-api
+npm install
+npm run dev
+```
+
+## Documentation à compléter
+
+Avant de présenter ce projet comme une API en production, préciser :
+- le besoin auquel il répond ;
+- les fonctionnalités réellement implémentées ;
+- les technologies et la structure du code ;
+- les routes API, si elles existent ;
+- les instructions de configuration et les tests.
+
+## Auteur
+
+Thérèse Dibor Faye
