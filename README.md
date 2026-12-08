@@ -1,27 +1,32 @@
-# RZ Business — site e-commerce
+# RZ Business — boutique en ligne
 
-Site web de présentation et de vente de produits RZ Business. Le projet propose un catalogue de produits, des tarifs, des informations de livraison et un parcours de prise de commande via WhatsApp.
+Projet frontend de vitrine e-commerce présentant un catalogue de produits, des informations commerciales et un parcours de prise de contact/commande.
 
-## Fonctionnalités présentes dans le code
+## Présentation
+
+L'interface a pour objectif de présenter l'offre de la boutique et de faciliter la découverte des produits par les visiteurs.
+
+## Fonctionnalités présentes dans l'interface
 
 - Présentation de la boutique et de son identité visuelle.
-- Catalogue de produits avec images, descriptions, formats et prix.
-- Affichage des zones et tarifs de livraison configurés.
-- Liens de prise de contact et de commande via WhatsApp.
-- Présentation des moyens de paiement mentionnés dans l'interface (Wave et Orange Money).
+- Catalogue de produits avec visuels, descriptions, formats et prix configurés.
+- Affichage des zones et tarifs de livraison renseignés dans la configuration.
+- Liens de contact et de commande via WhatsApp.
+- Présentation des moyens de paiement mentionnés dans l'interface, notamment Wave et Orange Money.
 
-## Technologies
+## Stack technique
 
-- React
-- TypeScript
+- React · TypeScript
 - Vite
 - Tailwind CSS
-- Composants d'interface Radix UI
+- Radix UI
 - Lucide React
 
-## Installation locale
+## Prérequis
 
-Prérequis : Node.js et npm.
+Node.js et npm.
+
+## Installation
 
 ```bash
 git clone https://github.com/faye84508-hub/pixel-precision-api.git
@@ -30,18 +35,21 @@ npm install
 npm run dev
 ```
 
-Pour générer le build de production :
+Pour générer les fichiers optimisés :
 
 ```bash
 npm run build
+npm run preview
 ```
 
-## Configuration et limites
+## Configuration du contenu
 
-- Les informations commerciales (produits, prix, livraison et coordonnées WhatsApp) sont configurées dans le code, notamment dans `src/config/site.ts`.
-- Le dépôt contient une interface e-commerce frontend. Le README et le code consulté ne permettent pas de confirmer l'existence d'un backend de commande ou d'un paiement en ligne opérationnel.
-- Vérifier les coordonnées commerciales, les tarifs et les informations affichées avant une mise en production.
+Les informations de la boutique sont notamment regroupées dans `src/config/site.ts`. Avant toute présentation publique, vérifier les noms, prix, coordonnées, liens WhatsApp, zones de livraison et informations de paiement.
+
+## Périmètre et limites
+
+Ce dépôt documente une interface frontend. La présence d'un catalogue ou de boutons de commande ne prouve pas l'existence d'un backend transactionnel ni d'un paiement en ligne intégré. Les commandes et paiements doivent être confirmés par les canaux réellement configurés par la boutique.
 
 ## Auteur
 
-Thérèse Dibor Faye
+**Thérèse Dibor Faye** · [GitHub](https://github.com/faye84508-hub)
