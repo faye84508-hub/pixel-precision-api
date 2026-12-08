@@ -1,21 +1,27 @@
-# Pixel Precision API
+# RZ Business — site e-commerce
 
-Dépôt associé à un projet initialisé avec [Lovable](https://lovable.dev).
+Site web de présentation et de vente de produits RZ Business. Le projet propose un catalogue de produits, des tarifs, des informations de livraison et un parcours de prise de commande via WhatsApp.
 
-## Présentation
+## Fonctionnalités présentes dans le code
 
-Le README d'origine indique un workflow de synchronisation avec l'éditeur Lovable. Le nom du dépôt évoque une API, mais les fonctionnalités backend et les endpoints n'ont pas encore été documentés ici.
+- Présentation de la boutique et de son identité visuelle.
+- Catalogue de produits avec images, descriptions, formats et prix.
+- Affichage des zones et tarifs de livraison configurés.
+- Liens de prise de contact et de commande via WhatsApp.
+- Présentation des moyens de paiement mentionnés dans l'interface (Wave et Orange Money).
 
-## Développement
+## Technologies
+
+- React
+- TypeScript
+- Vite
+- Tailwind CSS
+- Composants d'interface Radix UI
+- Lucide React
+
+## Installation locale
 
 Prérequis : Node.js et npm.
-
-```bash
-npm install
-npm run dev
-```
-
-Pour cloner le dépôt :
 
 ```bash
 git clone https://github.com/faye84508-hub/pixel-precision-api.git
@@ -24,14 +30,17 @@ npm install
 npm run dev
 ```
 
-## Documentation à compléter
+Pour générer le build de production :
 
-Avant de présenter ce projet comme une API en production, préciser :
-- le besoin auquel il répond ;
-- les fonctionnalités réellement implémentées ;
-- les technologies et la structure du code ;
-- les routes API, si elles existent ;
-- les instructions de configuration et les tests.
+```bash
+npm run build
+```
+
+## Configuration et limites
+
+- Les informations commerciales (produits, prix, livraison et coordonnées WhatsApp) sont configurées dans le code, notamment dans `src/config/site.ts`.
+- Le dépôt contient une interface e-commerce frontend. Le README et le code consulté ne permettent pas de confirmer l'existence d'un backend de commande ou d'un paiement en ligne opérationnel.
+- Vérifier les coordonnées commerciales, les tarifs et les informations affichées avant une mise en production.
 
 ## Auteur
 
